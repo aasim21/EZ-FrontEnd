@@ -22,7 +22,7 @@ body {
   position: relative;
   display: flex;
   background-color: #fff;
-  background-image: url("BG.png");
+  background-image: url("/BG.png");
   background-repeat: repeat;
   overflow-y: hidden;
   overflow-x: overlay;
