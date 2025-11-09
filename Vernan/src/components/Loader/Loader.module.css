@@ -1,0 +1,17 @@
+.loader{
+    border:2px solid;
+    border-radius: 50%;
+    border-top-width:0;
+    animation: spin 0.5s ease infinite;
+}
+
+@keyframes spin {
+    
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+}

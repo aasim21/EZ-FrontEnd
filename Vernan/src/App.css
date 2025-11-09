@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  font-family: "Instrument Sans", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.main_container {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  background-color: #fff;
+  background-image: url("BG.png");
+  background-repeat: repeat;
+  overflow-y: hidden;
+  overflow-x: overlay;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+
+::-webkit-scrollbar {
+  height: 0.3rem;
+  width: 0.3rem;
+  position: absolute;
+}
+
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fdd0c1; /* ✅ Your scroller color */
+  border-radius: 2rem; /* Optional rounding */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f9b9a4; /* Optional hover color */
+}

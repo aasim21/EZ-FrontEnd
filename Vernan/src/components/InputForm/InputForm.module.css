@@ -1,0 +1,44 @@
+.form_cont {
+  text-align: center;
+}
+
+.form_cont input {
+  display: block;
+  width: 100%;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  font-family: "Instrument Sans";
+  padding: 0.7rem 0.4rem;
+  border: 1px solid #eaeaea;
+  background-color: #fff;
+  border-radius: 0.3rem;
+}
+
+input:first-child{
+  margin-top: 0;
+}
+.form_cont textarea {
+  width: 100%;
+  background-color: #fff;
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+  padding: 0.6rem 0.5rem;
+  font-family: "Instrument Sans";
+  border: 1px solid #eaeaea;
+  border-radius: 0.3rem;
+  resize:none;
+}
+
+.submit_btn {
+  width: auto;
+  background-color: #f15d2b;
+  padding: 0.5rem 1rem;
+  border: none;
+  color: #fff;
+  font-family: "Instrument Sans";
+  font-size: 0.9rem;
+  border-radius: 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  white-space: nowrap;
+}

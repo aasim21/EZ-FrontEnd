@@ -1,0 +1,54 @@
+.nav_menu {
+  display: flex;
+  height: 100%;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.links_item {
+  font-family: "Instrument Sans";
+  font-weight: 400;
+  font-size: 1.1rem;
+  white-space: nowrap;
+  line-height: 100%;
+  font-style: normal;
+  text-decoration: none;
+  color: #000000;
+}
+
+.contact_btn {
+  border-radius: 1.7rem;
+  background-color: #f15d2b;
+  color: #fff;
+  display: flex;
+  height: 100%;
+  align-items: center;
+  padding: 0.3rem 1rem;
+}
+
+@media screen and (max-width: 720px) {
+  .nav_menu {
+    flex-direction: column;
+    min-width: 12.5rem;
+    align-items: flex-end;
+    padding: 1rem 0.7rem;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  }
+  .contact_btn {
+    height: 0;
+    padding: 1rem 0.8rem;
+  }
+  .links_item{
+    font-weight:500;
+  }
+}
+
+@media screen and (min-width: 720px) and (max-width: 1024px) {
+    .nav_menu{
+        gap:1rem;
+    }
+
+    .links_item{
+        font-size: 1rem;
+    }
+}
