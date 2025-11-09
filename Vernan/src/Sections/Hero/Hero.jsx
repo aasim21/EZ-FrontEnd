@@ -7,8 +7,8 @@ export default function Hero() {
     <div id = "hero" className={styles.main_container}>
       <div className={styles.left_container}>
         <div className={styles.img_container}>
-          <img id={styles.image1} src="Hero Mandala.png" alt="logo" />
-          <img id={styles.image2} src="VFilms Logo.png" alt="logo" />
+          <img id={styles.image1} src="Hero Mandala.png" alt="logo" loading = "lazy" />
+          <img id={styles.image2} src="VFilms Logo.png" alt="logo" loading = "lazy"/>
         </div>
       </div>
       <div className={styles.right_container}>
